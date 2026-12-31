@@ -6,7 +6,7 @@ My React work from the summer internship at Celebal Technologies, June to August
 
 A task board with drag and drop, due dates, a calendar view, charts, shared workspaces and export to PDF and CSV. Built with Next.js, TypeScript, Tailwind CSS and Firebase.
 
-**[Open the live app](https://csikanbanapp.vercel.app/)** · [Code and screenshots](KanBan)
+The original app is by [AjayKhati](https://ajaykhatii.vercel.app), who also runs the [live site](https://csikanbanapp.vercel.app/). This folder holds my version: [code and screenshots](KanBan).
 
 [![KanBan App start page](https://github.com/user-attachments/assets/73eb55a7-f1e5-4c9b-8d0f-82c16ed5810f)](KanBan)
 

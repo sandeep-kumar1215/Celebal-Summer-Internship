@@ -396,9 +396,18 @@ export default function Home() {
   {/* Bottom Row */}
   <div className="flex items-center justify-between px-6 md:px-20 py-6 border-t border-gray-200 dark:border-zinc-700 text-sm text-gray-500 dark:text-gray-400">
     <div>
-      Built by{' '}
+      Original app by{' '}
       <a
         href="https://ajaykhatii.vercel.app"
+        className="underline hover:text-black dark:hover:text-white"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        AjayKhati
+      </a>
+      {' · '}This version by{' '}
+      <a
+        href="https://sandeeplamba-portfolio.netlify.app/"
         className="underline hover:text-black dark:hover:text-white"
         target="_blank"
         rel="noopener noreferrer"

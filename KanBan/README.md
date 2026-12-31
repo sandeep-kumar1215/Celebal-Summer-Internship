@@ -96,4 +96,8 @@ npm run dev
 npm run build
 ```
 
+## Credits
+
+The original app is by [AjayKhati](https://ajaykhatii.vercel.app), who also runs the [live site](https://csikanbanapp.vercel.app/).
+
 # Thank You ❤
