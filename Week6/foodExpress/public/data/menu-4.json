@@ -1,0 +1,79 @@
+{
+  "restaurant": {
+    "id": "4",
+    "name": "Slice Street",
+    "cuisines": [
+      "Pizza",
+      "Italian"
+    ],
+    "areaName": "Elante Mall",
+    "avgRating": 4.2,
+    "deliveryTime": 30,
+    "costForTwo": 600,
+    "offer": "Buy 1 get 1",
+    "picture": "🍕",
+    "colour": "#ffdcd6"
+  },
+  "categories": [
+    {
+      "title": "Pizza",
+      "items": [
+        {
+          "id": "4-1-1",
+          "name": "Margherita",
+          "price": 249,
+          "veg": true,
+          "picture": "🍕",
+          "description": "Tomato, mozzarella and basil",
+          "bestseller": true
+        },
+        {
+          "id": "4-1-2",
+          "name": "Farmhouse",
+          "price": 329,
+          "veg": true,
+          "picture": "🍕",
+          "description": "Capsicum, onion, corn and mushroom",
+          "bestseller": false
+        },
+        {
+          "id": "4-1-3",
+          "name": "Chicken Pepperoni",
+          "price": 399,
+          "veg": false,
+          "picture": "🍕",
+          "description": "Extra cheese on a thin crust",
+          "bestseller": false
+        }
+      ]
+    },
+    {
+      "title": "Pasta",
+      "items": [
+        {
+          "id": "4-2-1",
+          "name": "Penne Arrabbiata",
+          "price": 269,
+          "veg": true,
+          "picture": "🍝",
+          "description": "Spicy tomato and garlic",
+          "bestseller": false
+        }
+      ]
+    },
+    {
+      "title": "Sides",
+      "items": [
+        {
+          "id": "4-3-1",
+          "name": "Garlic Bread",
+          "price": 149,
+          "veg": true,
+          "picture": "🥖",
+          "description": "Toasted with herb butter",
+          "bestseller": true
+        }
+      ]
+    }
+  ]
+}

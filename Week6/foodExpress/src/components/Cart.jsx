@@ -4,7 +4,6 @@ import {
   clearCart,
   increaseQuantity,
   decreaseQuantity,
-  removeItem,
 } from "../redux/cartSlice";
 
 const Cart = () => {
@@ -14,7 +13,7 @@ const Cart = () => {
   const calculateTotal = () => {
     return cartItems.reduce(
       (total, item) => 
-        total + (item.card.info.price || item.card.info.defaultPrice) * item.quantity,
+        total + item.card.info.price * item.quantity,
       0
     );
   };
@@ -22,11 +21,7 @@ const Cart = () => {
   if (cartItems.length === 0) {
     return (
       <div className="flex flex-col items-center justify-center h-[60vh]">
-        <img
-          src="https://res.cloudinary.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/2xempty_cart_yfxml0"
-          alt="Empty Cart"
-          className="w-60 mb-4"
-        />
+        <span className="text-8xl mb-4" aria-hidden="true">🛒</span>
         <h2 className="text-xl font-bold text-gray-700">Your cart is empty</h2>
         <p className="text-gray-500 mt-2">
           You can go to home page to view more restaurants
@@ -58,7 +53,7 @@ const Cart = () => {
               <div className="w-3/4">
                 <h3 className="font-medium">{item.card.info.name}</h3>
                 <p className="text-gray-600 text-sm mt-1">
-                  ₹{(item.card.info.price || item.card.info.defaultPrice) / 100}
+                  ₹{item.card.info.price}
                 </p>
               </div>
 
@@ -90,7 +85,7 @@ const Cart = () => {
           <div className="space-y-3">
             <div className="flex justify-between">
               <span>Subtotal</span>
-              <span>₹{calculateTotal() / 100}</span>
+              <span>₹{calculateTotal()}</span>
             </div>
             <div className="flex justify-between">
               <span>Delivery Fee</span>
@@ -98,7 +93,7 @@ const Cart = () => {
             </div>
             <div className="flex justify-between font-bold text-lg mt-3 pt-3 border-t">
               <span>Total</span>
-              <span>₹{(calculateTotal() / 100 + 49).toFixed(2)}</span>
+              <span>₹{calculateTotal() + 49}</span>
             </div>
           </div>
 

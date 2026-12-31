@@ -1,0 +1,181 @@
+{
+  "restaurants": [
+    {
+      "id": "1",
+      "name": "Tandoor Tales",
+      "cuisines": [
+        "North Indian",
+        "Mughlai"
+      ],
+      "areaName": "Sector 17",
+      "avgRating": 4.5,
+      "deliveryTime": 32,
+      "costForTwo": 500,
+      "offer": "20% off up to ₹100",
+      "picture": "🍛",
+      "colour": "#ffe3c2"
+    },
+    {
+      "id": "2",
+      "name": "Biryani Junction",
+      "cuisines": [
+        "Biryani",
+        "Hyderabadi"
+      ],
+      "areaName": "Sector 22",
+      "avgRating": 4.4,
+      "deliveryTime": 38,
+      "costForTwo": 450,
+      "offer": "Free raita over ₹399",
+      "picture": "🥘",
+      "colour": "#fff0c4"
+    },
+    {
+      "id": "3",
+      "name": "Dosa Corner",
+      "cuisines": [
+        "South Indian"
+      ],
+      "areaName": "Sector 35",
+      "avgRating": 4.6,
+      "deliveryTime": 25,
+      "costForTwo": 250,
+      "offer": "",
+      "picture": "🥥",
+      "colour": "#dff3e3"
+    },
+    {
+      "id": "4",
+      "name": "Slice Street",
+      "cuisines": [
+        "Pizza",
+        "Italian"
+      ],
+      "areaName": "Elante Mall",
+      "avgRating": 4.2,
+      "deliveryTime": 30,
+      "costForTwo": 600,
+      "offer": "Buy 1 get 1",
+      "picture": "🍕",
+      "colour": "#ffdcd6"
+    },
+    {
+      "id": "5",
+      "name": "Burger Barn",
+      "cuisines": [
+        "Burgers",
+        "Fast Food"
+      ],
+      "areaName": "Sector 8",
+      "avgRating": 4.1,
+      "deliveryTime": 22,
+      "costForTwo": 350,
+      "offer": "₹75 off over ₹299",
+      "picture": "🍔",
+      "colour": "#ffe9b8"
+    },
+    {
+      "id": "6",
+      "name": "Wok & Roll",
+      "cuisines": [
+        "Chinese",
+        "Asian"
+      ],
+      "areaName": "Sector 26",
+      "avgRating": 4.3,
+      "deliveryTime": 35,
+      "costForTwo": 450,
+      "offer": "",
+      "picture": "🍜",
+      "colour": "#ffd9cf"
+    },
+    {
+      "id": "7",
+      "name": "Momo Station",
+      "cuisines": [
+        "Tibetan",
+        "Street Food"
+      ],
+      "areaName": "Sector 15",
+      "avgRating": 4.7,
+      "deliveryTime": 20,
+      "costForTwo": 200,
+      "offer": "10% off",
+      "picture": "🥟",
+      "colour": "#e6e0fb"
+    },
+    {
+      "id": "8",
+      "name": "The Salad Bowl",
+      "cuisines": [
+        "Healthy",
+        "Salads"
+      ],
+      "areaName": "Sector 9",
+      "avgRating": 4.4,
+      "deliveryTime": 24,
+      "costForTwo": 400,
+      "offer": "",
+      "picture": "🥗",
+      "colour": "#d9f2d0"
+    },
+    {
+      "id": "9",
+      "name": "Sushi Lane",
+      "cuisines": [
+        "Japanese"
+      ],
+      "areaName": "Industrial Area",
+      "avgRating": 4,
+      "deliveryTime": 45,
+      "costForTwo": 900,
+      "offer": "15% off",
+      "picture": "🍣",
+      "colour": "#ffe0e6"
+    },
+    {
+      "id": "10",
+      "name": "Taco Tango",
+      "cuisines": [
+        "Mexican"
+      ],
+      "areaName": "Sector 7",
+      "avgRating": 4.2,
+      "deliveryTime": 28,
+      "costForTwo": 500,
+      "offer": "",
+      "picture": "🌮",
+      "colour": "#fff1b8"
+    },
+    {
+      "id": "11",
+      "name": "Sweet Tooth",
+      "cuisines": [
+        "Desserts",
+        "Ice Cream"
+      ],
+      "areaName": "Sector 11",
+      "avgRating": 4.8,
+      "deliveryTime": 18,
+      "costForTwo": 300,
+      "offer": "Free cookie over ₹249",
+      "picture": "🍰",
+      "colour": "#fbdcee"
+    },
+    {
+      "id": "12",
+      "name": "Chai Adda",
+      "cuisines": [
+        "Tea",
+        "Snacks"
+      ],
+      "areaName": "Sector 17",
+      "avgRating": 4.3,
+      "deliveryTime": 15,
+      "costForTwo": 150,
+      "offer": "",
+      "picture": "☕",
+      "colour": "#f3dfcc"
+    }
+  ]
+}

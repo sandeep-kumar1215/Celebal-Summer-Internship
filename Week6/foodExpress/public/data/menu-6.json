@@ -1,0 +1,79 @@
+{
+  "restaurant": {
+    "id": "6",
+    "name": "Wok & Roll",
+    "cuisines": [
+      "Chinese",
+      "Asian"
+    ],
+    "areaName": "Sector 26",
+    "avgRating": 4.3,
+    "deliveryTime": 35,
+    "costForTwo": 450,
+    "offer": "",
+    "picture": "🍜",
+    "colour": "#ffd9cf"
+  },
+  "categories": [
+    {
+      "title": "Noodles",
+      "items": [
+        {
+          "id": "6-1-1",
+          "name": "Hakka Noodles",
+          "price": 179,
+          "veg": true,
+          "picture": "🍜",
+          "description": "Tossed on high heat",
+          "bestseller": true
+        },
+        {
+          "id": "6-1-2",
+          "name": "Chilli Garlic Noodles",
+          "price": 199,
+          "veg": true,
+          "picture": "🍜",
+          "description": "Hotter, with burnt garlic",
+          "bestseller": false
+        }
+      ]
+    },
+    {
+      "title": "Starters",
+      "items": [
+        {
+          "id": "6-2-1",
+          "name": "Veg Manchurian",
+          "price": 189,
+          "veg": true,
+          "picture": "🧆",
+          "description": "Vegetable balls in a dark sauce",
+          "bestseller": false
+        },
+        {
+          "id": "6-2-2",
+          "name": "Chilli Chicken",
+          "price": 259,
+          "veg": false,
+          "picture": "🍗",
+          "description": "Peppers, onion and green chilli",
+          "bestseller": true
+        }
+      ]
+    },
+    {
+      "title": "Rice",
+      "items": [
+        {
+          "id": "6-3-1",
+          "name": "Egg Fried Rice",
+          "price": 189,
+          "veg": false,
+          "picture": "🍳",
+          "description": "Wok rice with scrambled egg",
+          "bestseller": false
+        }
+      ]
+    }
+  ]
+}

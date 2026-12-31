@@ -1,0 +1,79 @@
+{
+  "restaurant": {
+    "id": "5",
+    "name": "Burger Barn",
+    "cuisines": [
+      "Burgers",
+      "Fast Food"
+    ],
+    "areaName": "Sector 8",
+    "avgRating": 4.1,
+    "deliveryTime": 22,
+    "costForTwo": 350,
+    "offer": "₹75 off over ₹299",
+    "picture": "🍔",
+    "colour": "#ffe9b8"
+  },
+  "categories": [
+    {
+      "title": "Burgers",
+      "items": [
+        {
+          "id": "5-1-1",
+          "name": "Crispy Chicken Burger",
+          "price": 189,
+          "veg": false,
+          "picture": "🍔",
+          "description": "Fried chicken, slaw and mayo",
+          "bestseller": true
+        },
+        {
+          "id": "5-1-2",
+          "name": "Aloo Tikki Burger",
+          "price": 99,
+          "veg": true,
+          "picture": "🍔",
+          "description": "Potato patty with green chutney",
+          "bestseller": false
+        },
+        {
+          "id": "5-1-3",
+          "name": "Double Cheese Burger",
+          "price": 229,
+          "veg": true,
+          "picture": "🍔",
+          "description": "Two patties and melted cheese",
+          "bestseller": false
+        }
+      ]
+    },
+    {
+      "title": "Sides",
+      "items": [
+        {
+          "id": "5-2-1",
+          "name": "Peri Peri Fries",
+          "price": 119,
+          "veg": true,
+          "picture": "🍟",
+          "description": "Salted, spicy and hot",
+          "bestseller": false
+        }
+      ]
+    },
+    {
+      "title": "Shakes",
+      "items": [
+        {
+          "id": "5-3-1",
+          "name": "Chocolate Shake",
+          "price": 139,
+          "veg": true,
+          "picture": "🥤",
+          "description": "Thick, with chocolate sauce",
+          "bestseller": true
+        }
+      ]
+    }
+  ]
+}

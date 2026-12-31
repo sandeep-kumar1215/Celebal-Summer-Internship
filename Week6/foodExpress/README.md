@@ -1,14 +1,16 @@
-# Food Express - Swiggy Live API Frontend
+# Food Express
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Redux](https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white)
 ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white)
 
-Food Express is a React-based frontend web application that interfaces with Swiggy's live API to deliver a seamless food ordering experience.
+A food ordering front end built with React and Redux. Pick a restaurant, open its menu and fill your cart.
+
+**Live:** [lamba-food-express.netlify.app](https://lamba-food-express.netlify.app/)
 
 ## Features
 
-- **Live Swiggy API Integration**: Fetches real-time restaurant and menu data
+- **Demo data**: Restaurants and menus are loaded from `public/data`. The restaurants, ratings and prices are made up
 - **Modern UI with Shimmer Effects**: Implemented shimmer UI for loading states
 - **State Management**: Uses Redux for centralized state management
 - **Client-Side Routing**: React Router for smooth navigation
@@ -43,7 +45,7 @@ Food Express is a React-based frontend web application that interfaces with Swig
    ```
 4. Start the development server:
    ```bash
-   npm start
+   npm run dev
    ```
 
 ## Project Structure
@@ -68,7 +70,7 @@ food-express/
 ## Limitations
 
 - This is a frontend-only application (no backend server)
-- Uses Swiggy's public API which may have rate limits
+- It first used Swiggy's API. Swiggy blocks calls from other websites, so the app now has its own data
 - Cart data persists only during current session
 
 ## Contributing

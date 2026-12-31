@@ -1,29 +1,33 @@
-import { useState,useEffect } from "react";
-import { menu_api } from "../utils/constants";
-import useOnlineStatus from "./useOnlineStauts";
-const useRestaurantMenu =(resId)=>{
-    const status=useOnlineStatus();
-    if(status==false) return  <h1>Oops something went wrong you are offline !!!...</h1>
+import { useState, useEffect } from "react";
+import { menu_api } from "./constants";
 
-    const [resInfo, setResInfo] = useState(null);
-    useEffect(() => {
-        const fetchResInfo = async () => {
-        try {
-            const response = await fetch(`${menu_api}${resId}`);
-            if (!response.ok) {
-            throw new Error("Failed to fetch data");
-            }
-            const data = await response.json();
-            setResInfo(data); // Store the fetched data in state
-        } catch (error) {
+// Returns null while the menu loads, and { error: true } when there is no such menu.
+const useRestaurantMenu = (resId) => {
+  const [menu, setMenu] = useState(null);
+
+  useEffect(() => {
+    let current = true;
+
+    const fetchMenu = async () => {
+      try {
+        const response = await fetch(menu_api(resId));
+        if (!response.ok) throw new Error("Failed to fetch data");
+        const data = await response.json();
+        if (current) setMenu(data);
+      } catch (error) {
         console.error("Error fetching data: ", error);
+        if (current) setMenu({ error: true });
       }
     };
 
-    fetchResInfo();
-  }, [resId]); // Adding resId as a dependency so the effect runs again when resId changes
+    setMenu(null);
+    fetchMenu();
+    return () => {
+      current = false;
+    };
+  }, [resId]);
 
-return resInfo;
+  return menu;
+};
 
-}
 export default useRestaurantMenu;

@@ -1,0 +1,78 @@
+{
+  "restaurant": {
+    "id": "3",
+    "name": "Dosa Corner",
+    "cuisines": [
+      "South Indian"
+    ],
+    "areaName": "Sector 35",
+    "avgRating": 4.6,
+    "deliveryTime": 25,
+    "costForTwo": 250,
+    "offer": "",
+    "picture": "🥥",
+    "colour": "#dff3e3"
+  },
+  "categories": [
+    {
+      "title": "Dosa",
+      "items": [
+        {
+          "id": "3-1-1",
+          "name": "Masala Dosa",
+          "price": 129,
+          "veg": true,
+          "picture": "🥞",
+          "description": "Crisp dosa with potato masala",
+          "bestseller": true
+        },
+        {
+          "id": "3-1-2",
+          "name": "Paneer Dosa",
+          "price": 159,
+          "veg": true,
+          "picture": "🧀",
+          "description": "Filled with spiced paneer",
+          "bestseller": false
+        }
+      ]
+    },
+    {
+      "title": "Breakfast",
+      "items": [
+        {
+          "id": "3-2-1",
+          "name": "Idli Sambar",
+          "price": 89,
+          "veg": true,
+          "picture": "🍚",
+          "description": "Three idlis with hot sambar",
+          "bestseller": false
+        },
+        {
+          "id": "3-2-2",
+          "name": "Medu Vada",
+          "price": 99,
+          "veg": true,
+          "picture": "🍩",
+          "description": "Two vadas with coconut chutney",
+          "bestseller": false
+        }
+      ]
+    },
+    {
+      "title": "Drinks",
+      "items": [
+        {
+          "id": "3-3-1",
+          "name": "Filter Coffee",
+          "price": 49,
+          "veg": true,
+          "picture": "☕",
+          "description": "Strong, frothy and sweet",
+          "bestseller": true
+        }
+      ]
+    }
+  ]
+}

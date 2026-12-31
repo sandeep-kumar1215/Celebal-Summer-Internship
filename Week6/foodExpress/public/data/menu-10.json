@@ -1,0 +1,69 @@
+{
+  "restaurant": {
+    "id": "10",
+    "name": "Taco Tango",
+    "cuisines": [
+      "Mexican"
+    ],
+    "areaName": "Sector 7",
+    "avgRating": 4.2,
+    "deliveryTime": 28,
+    "costForTwo": 500,
+    "offer": "",
+    "picture": "🌮",
+    "colour": "#fff1b8"
+  },
+  "categories": [
+    {
+      "title": "Tacos",
+      "items": [
+        {
+          "id": "10-1-1",
+          "name": "Chicken Tacos",
+          "price": 229,
+          "veg": false,
+          "picture": "🌮",
+          "description": "Three soft tacos with salsa",
+          "bestseller": true
+        },
+        {
+          "id": "10-1-2",
+          "name": "Bean Tacos",
+          "price": 189,
+          "veg": true,
+          "picture": "🌮",
+          "description": "Black beans, corn and lime",
+          "bestseller": false
+        }
+      ]
+    },
+    {
+      "title": "Burritos",
+      "items": [
+        {
+          "id": "10-2-1",
+          "name": "Paneer Burrito",
+          "price": 239,
+          "veg": true,
+          "picture": "🌯",
+          "description": "Rice, beans and grilled paneer",
+          "bestseller": false
+        }
+      ]
+    },
+    {
+      "title": "Sides",
+      "items": [
+        {
+          "id": "10-3-1",
+          "name": "Loaded Nachos",
+          "price": 199,
+          "veg": true,
+          "picture": "🧀",
+          "description": "Cheese sauce and jalapeños",
+          "bestseller": true
+        }
+      ]
+    }
+  ]
+}

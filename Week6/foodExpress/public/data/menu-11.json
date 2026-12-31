@@ -1,0 +1,70 @@
+{
+  "restaurant": {
+    "id": "11",
+    "name": "Sweet Tooth",
+    "cuisines": [
+      "Desserts",
+      "Ice Cream"
+    ],
+    "areaName": "Sector 11",
+    "avgRating": 4.8,
+    "deliveryTime": 18,
+    "costForTwo": 300,
+    "offer": "Free cookie over ₹249",
+    "picture": "🍰",
+    "colour": "#fbdcee"
+  },
+  "categories": [
+    {
+      "title": "Cakes",
+      "items": [
+        {
+          "id": "11-1-1",
+          "name": "Chocolate Truffle Slice",
+          "price": 129,
+          "veg": true,
+          "picture": "🍰",
+          "description": "Dark, soft and rich",
+          "bestseller": true
+        },
+        {
+          "id": "11-1-2",
+          "name": "Blueberry Cheesecake",
+          "price": 179,
+          "veg": true,
+          "picture": "🍰",
+          "description": "Baked, with berry topping",
+          "bestseller": false
+        }
+      ]
+    },
+    {
+      "title": "Ice cream",
+      "items": [
+        {
+          "id": "11-2-1",
+          "name": "Kesar Pista Kulfi",
+          "price": 79,
+          "veg": true,
+          "picture": "🍦",
+          "description": "Saffron and pistachio",
+          "bestseller": true
+        }
+      ]
+    },
+    {
+      "title": "Mithai",
+      "items": [
+        {
+          "id": "11-3-1",
+          "name": "Gulab Jamun",
+          "price": 69,
+          "veg": true,
+          "picture": "🍮",
+          "description": "Two pieces, served warm",
+          "bestseller": false
+        }
+      ]
+    }
+  ]
+}

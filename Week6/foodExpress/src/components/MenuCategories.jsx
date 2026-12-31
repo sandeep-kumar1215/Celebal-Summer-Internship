@@ -2,7 +2,7 @@ import MenuItemsList from './MenuItemsList';
 
 const MenuCategories = ({ data, isExpanded, onToggle }) => {
   const title = data?.title || "No Title Provided";
-  const items = data?.itemCards || [];
+  const items = (data?.items || []).map((info) => ({ card: { info } }));
   const itemCount = items.length;
 
   return (

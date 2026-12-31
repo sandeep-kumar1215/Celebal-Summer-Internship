@@ -2,36 +2,39 @@ import Shimmer from "./Shimmer";
 import useRestaurantMenu from "../utils/useRestaurantMenu";
 import useOnlineStatus from "../utils/useOnlineStauts";
 import MenuCategories from "./MenuCategories";
-import { useParams } from "react-router-dom";
+import { Link, useParams } from "react-router-dom";
 import { useState } from "react";
 
 const Menu = () => {
   const { resId } = useParams();
   const resInfo = useRestaurantMenu(resId);
   const status = useOnlineStatus();
-  const [expandedCategoryIdx, setExpandedCategoryIdx] = useState(null);
+  const [expandedCategoryIdx, setExpandedCategoryIdx] = useState(0);
 
   if (!status) return <h1 className="text-center text-red-500">Oops! You are offline. Please check your internet connection.</h1>;
   if (!resInfo) return <Shimmer />;
 
-  // Safely extract restaurant info with fallbacks
-  const restaurantInfo = resInfo?.data?.cards[2]?.card?.card?.info || {};
+  if (resInfo.error) {
+    return (
+      <div className="text-center py-20">
+        <h1 className="text-xl font-medium text-gray-700">This menu could not be loaded.</h1>
+        <Link to="/" className="inline-block mt-4 text-orange-600 font-medium underline">
+          See all restaurants
+        </Link>
+      </div>
+    );
+  }
+
   const { 
     name = "Unknown Restaurant", 
     cuisines = [], 
-    costForTwoMessage = "", 
-    avgRating = "", 
-    totalRatingsString = "",
+    costForTwo = "",
+    avgRating = "",
     areaName = "",
-    sla = {}
-  } = restaurantInfo;
+    deliveryTime = ""
+  } = resInfo.restaurant || {};
 
-  // Safely extract categories with fallback
-  const categories = 
-    resInfo?.data?.cards[4]?.groupedCard?.cardGroupMap?.REGULAR?.cards?.filter(
-      (c) => c.card?.card?.["@type"] === 
-        "type.googleapis.com/swiggy.presentation.food.v2.ItemCategory"
-    ) || [];
+  const categories = resInfo.categories || [];
 
   const toggleCategory = (index) => {
     setExpandedCategoryIdx(expandedCategoryIdx === index ? null : index);
@@ -48,13 +51,12 @@ const Menu = () => {
           </div>
           <div className="border border-gray-200 rounded-lg p-2 text-center">
             <span className="block text-green-600 font-bold text-lg">★ {avgRating}</span>
-            <span className="text-xs text-gray-500">{totalRatingsString}</span>
           </div>
         </div>
 
         <div className="flex items-center gap-8 text-sm text-gray-600 mb-4">
-          <span>{costForTwoMessage}</span>
-          <span>{sla?.deliveryTime} mins</span>
+          <span>₹{costForTwo} for two</span>
+          <span>{deliveryTime} mins</span>
         </div>
 
         <div className="flex gap-4">
@@ -75,8 +77,8 @@ const Menu = () => {
       <div>
         {categories.map((category, index) => (
           <MenuCategories
-            key={category?.card?.card?.title || index}
-            data={category?.card?.card}
+            key={category.title}
+            data={category}
             isExpanded={index === expandedCategoryIdx}
             onToggle={() => toggleCategory(index)}
           />

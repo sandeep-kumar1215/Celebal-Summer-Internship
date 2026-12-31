@@ -1,0 +1,88 @@
+{
+  "restaurant": {
+    "id": "1",
+    "name": "Tandoor Tales",
+    "cuisines": [
+      "North Indian",
+      "Mughlai"
+    ],
+    "areaName": "Sector 17",
+    "avgRating": 4.5,
+    "deliveryTime": 32,
+    "costForTwo": 500,
+    "offer": "20% off up to ₹100",
+    "picture": "🍛",
+    "colour": "#ffe3c2"
+  },
+  "categories": [
+    {
+      "title": "Main course",
+      "items": [
+        {
+          "id": "1-1-1",
+          "name": "Butter Chicken",
+          "price": 329,
+          "veg": false,
+          "picture": "🍛",
+          "description": "Slow-cooked chicken in tomato and cream",
+          "bestseller": true
+        },
+        {
+          "id": "1-1-2",
+          "name": "Paneer Butter Masala",
+          "price": 279,
+          "veg": true,
+          "picture": "🧀",
+          "description": "Soft paneer in a mild tomato gravy",
+          "bestseller": false
+        },
+        {
+          "id": "1-1-3",
+          "name": "Dal Makhani",
+          "price": 229,
+          "veg": true,
+          "picture": "🍲",
+          "description": "Black lentils, cooked overnight",
+          "bestseller": true
+        }
+      ]
+    },
+    {
+      "title": "Starters",
+      "items": [
+        {
+          "id": "1-2-1",
+          "name": "Tandoori Chicken",
+          "price": 349,
+          "veg": false,
+          "picture": "🍗",
+          "description": "Half chicken, charred in the tandoor",
+          "bestseller": false
+        },
+        {
+          "id": "1-2-2",
+          "name": "Seekh Kebab",
+          "price": 299,
+          "veg": false,
+          "picture": "🍢",
+          "description": "Minced mutton on skewers",
+          "bestseller": false
+        }
+      ]
+    },
+    {
+      "title": "Rice",
+      "items": [
+        {
+          "id": "1-3-1",
+          "name": "Jeera Rice",
+          "price": 139,
+          "veg": true,
+          "picture": "🍚",
+          "description": "Basmati with cumin and ghee",
+          "bestseller": false
+        }
+      ]
+    }
+  ]
+}

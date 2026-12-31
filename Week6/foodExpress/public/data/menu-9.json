@@ -1,0 +1,55 @@
+{
+  "restaurant": {
+    "id": "9",
+    "name": "Sushi Lane",
+    "cuisines": [
+      "Japanese"
+    ],
+    "areaName": "Industrial Area",
+    "avgRating": 4,
+    "deliveryTime": 45,
+    "costForTwo": 900,
+    "offer": "15% off",
+    "picture": "🍣",
+    "colour": "#ffe0e6"
+  },
+  "categories": [
+    {
+      "title": "Sushi",
+      "items": [
+        {
+          "id": "9-1-1",
+          "name": "Salmon Nigiri",
+          "price": 449,
+          "veg": false,
+          "picture": "🍣",
+          "description": "Four pieces",
+          "bestseller": true
+        },
+        {
+          "id": "9-1-2",
+          "name": "Avocado Roll",
+          "price": 349,
+          "veg": true,
+          "picture": "🥑",
+          "description": "Eight pieces with sesame",
+          "bestseller": false
+        }
+      ]
+    },
+    {
+      "title": "Ramen",
+      "items": [
+        {
+          "id": "9-2-1",
+          "name": "Miso Ramen",
+          "price": 399,
+          "veg": true,
+          "picture": "🍜",
+          "description": "Rich broth, tofu and corn",
+          "bestseller": true
+        }
+      ]
+    }
+  ]
+}

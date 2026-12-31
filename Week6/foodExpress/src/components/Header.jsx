@@ -14,12 +14,12 @@ const Header = () => {
   );
 
   return (
-    <div className="flex justify-between items-center p-4 sticky top-0 z-50 
+    <div className="flex justify-between items-center p-3 sm:p-4 sticky top-0 z-50 
     bg-gradient-to-r from-orange-400 to-orange-500 shadow-lg">
       {/* Logo */}
-      <Link to="/" className="logo-container flex items-center">
+      <Link to="/" className="logo-container flex items-center shrink-0">
         <img 
-          className="w-12 h-12 object-contain rounded-full border-2 border-white shadow-md" 
+          className="w-9 h-9 sm:w-12 sm:h-12 shrink-0 object-contain rounded-full border-2 border-white shadow-md" 
           src={logo_url} 
           alt="Food App Logo" 
         />
@@ -28,11 +28,11 @@ const Header = () => {
 
       {/* Navigation */}
       <div className="flex items-center">
-        <ul className="flex space-x-4 sm:space-x-6">
+        <ul className="flex items-center space-x-0.5 sm:space-x-6">
           <li>
             <Link 
               to="/" 
-              className="text-white hover:text-gray-100 font-medium text-sm transition-colors px-2 py-1 rounded hover:bg-orange-600"
+              className="text-white hover:text-gray-100 font-medium text-sm transition-colors px-1.5 sm:px-2 py-1 rounded hover:bg-orange-600"
             >
               Home
             </Link>
@@ -40,7 +40,7 @@ const Header = () => {
           <li>
             <Link 
               to="/about" 
-              className="text-white hover:text-gray-100 font-medium text-sm transition-colors px-2 py-1 rounded hover:bg-orange-600"
+              className="text-white hover:text-gray-100 font-medium text-sm transition-colors px-1.5 sm:px-2 py-1 rounded hover:bg-orange-600"
             >
               About
             </Link>
@@ -48,7 +48,7 @@ const Header = () => {
           <li>
             <Link 
               to="/contact" 
-              className="text-white hover:text-gray-100 font-medium text-sm transition-colors px-2 py-1 rounded hover:bg-orange-600"
+              className="text-white hover:text-gray-100 font-medium text-sm transition-colors px-1.5 sm:px-2 py-1 rounded hover:bg-orange-600"
             >
               Contact
             </Link>
@@ -56,9 +56,9 @@ const Header = () => {
           <li className="relative">
             <Link 
               to="/cart" 
-              className="flex items-center text-white hover:text-gray-100 font-medium text-sm transition-colors px-2 py-1 rounded hover:bg-orange-600"
+              className="flex items-center text-white hover:text-gray-100 font-medium text-sm transition-colors px-1.5 sm:px-2 py-1 rounded hover:bg-orange-600"
             >
-              <span className="mr-1 text-lg">🛒</span> 
+              <span className="mr-1 text-lg hidden sm:inline">🛒</span> 
               Cart
               {cartItemCount > 0 && (
                 <span className="absolute -top-2 -right-2 bg-white text-orange-500 text-xs font-bold 
@@ -70,7 +70,7 @@ const Header = () => {
           </li>
           <li>
             <button
-              className="bg-white text-orange-500 px-4 py-1.5 rounded-md hover:bg-gray-100 hover:shadow-md transition-all text-sm font-bold"
+              className="bg-white text-orange-500 px-3 sm:px-4 py-1.5 ml-1 rounded-md hover:bg-gray-100 hover:shadow-md transition-all text-sm font-bold"
               onClick={() => (logele === "Login" ? setLogEle("Logout") : setLogEle("Login"))}
             >
               {logele}

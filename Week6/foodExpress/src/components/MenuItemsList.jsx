@@ -1,7 +1,7 @@
 import React from 'react';
-import { cdn_url } from '../utils/constants';
+import Picture from './Picture';
 import { useDispatch, useSelector } from 'react-redux';
-import { addItem, removeItem, increaseQuantity, decreaseQuantity } from '../redux/cartSlice';
+import { addItem, increaseQuantity, decreaseQuantity } from '../redux/cartSlice';
 
 const MenuItemsList = ({ items }) => {
   const dispatch = useDispatch();
@@ -27,9 +27,7 @@ const MenuItemsList = ({ items }) => {
   return (
     <div className="space-y-6">
       {items.map((item) => {
-        const price = item.card.info.price 
-          ? item.card.info.price / 100 
-          : item.card.info.defaultPrice / 100;
+        const price = item.card.info.price;
         const itemId = item.card.info.id;
         const quantity = getItemQuantity(itemId);
 
@@ -41,17 +39,15 @@ const MenuItemsList = ({ items }) => {
             {/* Item details */}
             <div className="flex-grow pr-4 w-3/4">
               <div className="flex items-center gap-2 mb-1">
-                {item.card.info.itemAttribute?.vegClassifier && (
-                  <span className="inline-flex items-center justify-center w-4 h-4 border rounded-sm">
-                    {item.card.info.itemAttribute.vegClassifier === 'VEG' ? (
-                      <span className="w-2 h-2 bg-green-500 rounded-sm"></span>
-                    ) : (
-                      <span className="w-2 h-2 bg-red-500 rounded-sm"></span>
-                    )}
-                  </span>
-                )}
+                <span
+                  role="img"
+                  aria-label={item.card.info.veg ? 'Vegetarian' : 'Not vegetarian'}
+                  className="inline-flex items-center justify-center w-4 h-4 border rounded-sm"
+                >
+                  <span className={"w-2 h-2 rounded-sm " + (item.card.info.veg ? "bg-green-500" : "bg-red-500")}></span>
+                </span>
                 
-                {item.card.info.isBestseller && (
+                {item.card.info.bestseller && (
                   <span className="text-xs text-amber-700 font-medium">
                     ★ Bestseller
                   </span>
@@ -64,11 +60,6 @@ const MenuItemsList = ({ items }) => {
               
               <p className="text-gray-600 mt-1 flex items-center gap-2">
                 <span className="font-medium">₹{price}</span>
-                {item.card.info.offerTags?.length > 0 && (
-                  <span className="text-xs bg-green-50 text-green-600 px-1.5 py-0.5 rounded">
-                    {item.card.info.offerTags[0].title}
-                  </span>
-                )}
               </p>
               
               {item.card.info.description && (
@@ -80,13 +71,7 @@ const MenuItemsList = ({ items }) => {
 
             {/* Item image and quantity controls */}
             <div className="relative w-1/4 flex-shrink-0">
-              {item.card.info.imageId && (
-                <img 
-                  src={cdn_url + item.card.info.imageId} 
-                  className="w-full h-24 object-cover rounded-lg"
-                  alt={item.card.info.name}
-                />
-              )}
+              <Picture emoji={item.card.info.picture} label={item.card.info.name} className="w-full h-24 pb-5 rounded-lg text-4xl" />
               
               <div className="absolute bottom-0 left-0 right-0 flex justify-center">
                 {quantity === 0 ? (

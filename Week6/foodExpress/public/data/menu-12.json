@@ -1,0 +1,65 @@
+{
+  "restaurant": {
+    "id": "12",
+    "name": "Chai Adda",
+    "cuisines": [
+      "Tea",
+      "Snacks"
+    ],
+    "areaName": "Sector 17",
+    "avgRating": 4.3,
+    "deliveryTime": 15,
+    "costForTwo": 150,
+    "offer": "",
+    "picture": "☕",
+    "colour": "#f3dfcc"
+  },
+  "categories": [
+    {
+      "title": "Chai",
+      "items": [
+        {
+          "id": "12-1-1",
+          "name": "Masala Chai",
+          "price": 39,
+          "veg": true,
+          "picture": "☕",
+          "description": "Ginger, cardamom and full milk",
+          "bestseller": true
+        },
+        {
+          "id": "12-1-2",
+          "name": "Lemon Tea",
+          "price": 35,
+          "veg": true,
+          "picture": "🍋",
+          "description": "Light, with honey",
+          "bestseller": false
+        }
+      ]
+    },
+    {
+      "title": "Snacks",
+      "items": [
+        {
+          "id": "12-2-1",
+          "name": "Samosa",
+          "price": 30,
+          "veg": true,
+          "picture": "🥟",
+          "description": "Two pieces with mint chutney",
+          "bestseller": true
+        },
+        {
+          "id": "12-2-2",
+          "name": "Bombay Sandwich",
+          "price": 89,
+          "veg": true,
+          "picture": "🥪",
+          "description": "Grilled, with potato and chutney",
+          "bestseller": false
+        }
+      ]
+    }
+  ]
+}

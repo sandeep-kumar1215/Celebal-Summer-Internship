@@ -2,13 +2,14 @@ import RestaruantCard from "./RestaruantCard";
 import { useState, useEffect } from "react";
 import Shimmer from "./Shimmer";
 import { Link } from "react-router-dom";
-import { Chandigarh_api } from "../utils/constants";
+import { restaurants_api } from "../utils/constants";
 import useOnlineStatus from "../utils/useOnlineStauts";
 
 const Body = () => {
   const [listOfRestaurant, setListOfRestaurant] = useState([]);
   const [filteredListOfRestaurant, setFilteredListOfRestaurant] = useState([]);
   const [searchText, setSearchText] = useState("");
+  const [failed, setFailed] = useState(false);
 
   useEffect(() => {
     fetchData();
@@ -16,13 +17,14 @@ const Body = () => {
 
   const fetchData = async () => {
     try {
-      const data = await fetch(Chandigarh_api);
+      const data = await fetch(restaurants_api);
       const jsondata = await data.json();
-      const restaurants = jsondata?.data?.cards[4]?.card?.card?.gridElements?.infoWithStyle?.restaurants || [];
+      const restaurants = (jsondata?.restaurants || []).map((info) => ({ info }));
       setListOfRestaurant(restaurants);
       setFilteredListOfRestaurant(restaurants);
     } catch (error) {
       console.error("Error fetching data:", error);
+      setFailed(true);
     }
   };
 
@@ -33,6 +35,20 @@ const Body = () => {
         <h1 className="text-2xl text-red-500 font-semibold">
           Oops! You are offline. Please check your internet connection.
         </h1>
+      </div>
+    );
+  }
+
+  if (failed) {
+    return (
+      <div className="text-center py-20">
+        <h1 className="text-xl font-medium text-gray-700">The restaurants could not be loaded.</h1>
+        <button
+          className="mt-4 bg-orange-500 text-white px-4 py-2 rounded-lg hover:bg-orange-600 transition-colors"
+          onClick={() => window.location.reload()}
+        >
+          Try again
+        </button>
       </div>
     );
   }
@@ -106,6 +122,9 @@ const Body = () => {
           ))}
         </div>
       )}
+      <p className="text-center text-sm text-gray-500 mt-10">
+        This is a demo. The restaurants, ratings and prices are made up.
+      </p>
     </div>
   );
 };
