@@ -8,7 +8,7 @@ A task board with drag and drop, due dates, a calendar view, charts, shared work
 
 **[Open the live app](https://csikanbanapp.vercel.app/)** · [Code and screenshots](KanBan)
 
-[![KanBan App dashboard](https://github.com/user-attachments/assets/dd748cca-bd50-4702-a260-537d503c1a7d)](KanBan)
+[![KanBan App start page](https://github.com/user-attachments/assets/73eb55a7-f1e5-4c9b-8d0f-82c16ed5810f)](KanBan)
 
 ## Week by week
 
